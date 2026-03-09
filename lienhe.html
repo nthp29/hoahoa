@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên hệ - G4 Florist</title>
+    <link rel="stylesheet" href="hoahoa.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        /* CSS riêng cho trang liên hệ */
+        .contact-container {
+            padding: 80px 10%;
+            text-align: center;
+        }
+
+        .contact-form {
+            max-width: 500px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+            .contact-form input, .contact-form textarea {
+                width: 100%;
+                padding: 12px;
+                margin: 10px 0;
+                border: 1px solid #ddd;
+                border-radius: 8px;
+            }
+
+        .submit-btn {
+            background: #ff6b81;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+            width: 100%;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">G4 <span>Florist</span></div>
+        <nav>
+            <a href="hoahoa.html">Trang chủ</a>
+            <a href="hoahoa.html#products">Sản phẩm</a>
+            <a href="lienhe.html">Liên hệ</a>
+        </nav>
+    </header>
+
+    <section class="contact-container">
+        <h2>Gửi lời nhắn cho chúng mình</h2>
+        <p>Nếu bạn cần tư vấn về hoa, đừng ngần ngại nhé!</p>
+        <form class="contact-form">
+            <input type="text" placeholder="Họ và tên của bạn" required>
+            <input type="email" placeholder="Email liên hệ">
+            <textarea rows="5" placeholder="Bạn muốn đặt hoa gì nhỉ?"></textarea>
+            <button type="submit" class="submit-btn">Gửi ngay</button>
+        </form>
+    </section>
+</body>
+</html>

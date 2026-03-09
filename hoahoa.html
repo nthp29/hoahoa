@@ -1,0 +1,93 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiệm Hoa G4 Florist | Giao Hoa Tận Nơi</title>
+    <link rel="stylesheet" href="hoahoa.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">G4 <span>Florist</span></div>
+        <nav>
+            <a href="hoahoa.html">Trang chủ</a>
+            <a href="hoahoa.html#products">Sản phẩm</a>
+            <a href="lienhe.html">Liên hệ</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Trao gửi yêu thương qua từng cánh hoa</h2>
+            <p>Giảm giá 20% cho đơn hàng đầu tiên</p>
+            <a href="#products" class="btn">Xem ngay</a>
+        </div>
+    </section>
+
+    <section id="products" class="product-section">
+        <h2 class="section-title">Sản phẩm nổi bật</h2>
+        <div class="product-grid">
+            <article class="flower-card">
+                <div class="badge">Bán chạy</div>
+                <img src="Hoa_hong.jpg" alt="Hoa Hồng">
+                <div class="info">
+                    <h3>Hoa Hồng</h3>
+                    <p class="price">450.000đ <span class="old-price">550.000đ</span></p>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+            </article>
+
+            <article class="flower-card">
+                <img src="Hoa_huong_duong.jpg" alt="Hoa Hướng Dương">
+                <div class="info">
+                    <h3>Hướng Dương</h3>
+                    <p class="price">320.000đ</p>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+            </article>
+
+            <article class="flower-card">
+                <img src="Tulip.jpg" alt="Hoa Tulip">
+                <div class="info">
+                    <h3>Tulip</h3>
+                    <p class="price">600.000đ</p>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 G4 Florist - Thiết kế bởi G4</p>
+    </footer>
+
+
+    <script>
+        // JavaScript: Xử lý hiệu ứng thêm vào giỏ hàng
+        const buttons = document.querySelectorAll('.add-to-cart');
+
+        buttons.forEach(btn => {
+            btn.addEventListener('click', function () {
+                // Hiệu ứng đổi trạng thái nút
+                this.innerHTML = "✓ Đã thêm";
+                this.style.background = "#2ecc71";
+                this.style.color = "white";
+                this.style.borderColor = "#2ecc71";
+
+                // Tạo một hiệu ứng nhỏ "bay" lên (optional)
+                this.style.transform = "scale(0.9)";
+
+                setTimeout(() => {
+                    this.innerHTML = "Thêm vào giỏ";
+                    this.style.background = "transparent";
+                    this.style.color = "#ff6b81";
+                    this.style.borderColor = "#ff6b81";
+                    this.style.transform = "scale(1)";
+                }, 1500);
+            });
+        });
+    </script>
+</body>
+</html>
